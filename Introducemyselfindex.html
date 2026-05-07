@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JINDA M. | Official Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;600&family=Montserrat:ital,wght@1,700&family=Zhi+Mang+Xing&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Anuphan', sans-serif; scroll-behavior: smooth; background-color: #fdfcfb; }
+        .chinese-font { font-family: 'Zhi+Mang+Xing', cursive; }
+        .title-gradient {
+            background: linear-gradient(to right, #ff91a4, #739072);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .section-card { transition: all 0.4s ease; border: 1px solid #eee; }
+        .section-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.05); }
+    </style>
+</head>
+<body>
+
+    <!-- SECTION 1: HERO (หน้าแรกสุดปัง) -->
+    <section class="min-h-screen flex items-center justify-center bg-white p-10">
+        <div class="max-w-4xl w-full flex flex-col md:flex-row items-center gap-10">
+            <div class="relative group">
+                <div class="absolute -inset-4 bg-pink-100 rounded-[40px] rotate-3 group-hover:rotate-0 transition duration-500"></div>
+                <!-- รูปผู้หญิงสวยๆ สไตล์สาวจีน -->
+                <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=500&q=80" 
+                     alt="Jinda" class="relative rounded-[30px] w-80 h-[450px] object-cover shadow-2xl">
+                <div class="absolute -bottom-5 -right-5 bg-black text-white p-4 rounded-2xl rotate-12 shadow-xl">
+                    <p class="text-xs font-bold uppercase tracking-widest">Thai-Chinese Girl</p>
+                </div>
+            </div>
+            <div class="text-left space-y-4">
+                <h2 class="chinese-font text-5xl text-pink-400">金达</h2>
+                <h1 class="text-6xl font-extrabold tracking-tighter">JINDA <br><span class="title-gradient">MALEESRISUKSAI</span></h1>
+                <p class="text-gray-400 font-bold tracking-[0.3em] uppercase text-sm">Student ID: 6757200074</p>
+                <div class="pt-6">
+                    <a href="#about" class="bg-black text-white px-8 py-3 rounded-full hover:bg-pink-500 transition shadow-lg">Discover Me ✨</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT (ตัวตนความสดใสที่ PIM) -->
+    <section id="about" class="py-24 bg-[#F9FDF9]">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div class="space-y-6">
+                    <h3 class="text-3xl font-bold italic">"Cute, Cool, and Ambition."</h3>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        สวัสดีค่ะ! จินดาเองนะ เป็นคนไทยเชื้อสายจีนที่มีพลังความสดใสแบบเกินร้อย 💖 ตอนนี้กำลังมุ่งมั่นเรียนด้าน <span class="font-bold text-black border-b-2 border-pink-300">ภาษาอังกฤษ</span> อยู่ที่สถาบันปัญญาภิวัฒน์ (PIM แจ้งวัฒนะ) ค่ะ
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white p-6 rounded-3xl text-center shadow-sm">
+                        <span class="text-4xl">🍣</span>
+                        <p class="text-sm font-bold mt-2">Sushi Addict</p>
+                    </div>
+                    <div class="bg-[#739072] text-white p-6 rounded-3xl text-center shadow-sm">
+                        <span class="text-4xl">🍵</span>
+                        <p class="text-sm font-bold mt-2">Matcha Lover</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: PASSION (สิ่งที่รักและงานอดิเรก) -->
+    <section class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-16">My Creative World 🎨</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="section-card p-10 rounded-[40px] bg-pink-50">
+                    <p class="text-4xl mb-4">🎨</p>
+                    <h4 class="font-bold">Art</h4>
+                </div>
+                <div class="section-card p-10 rounded-[40px] bg-orange-50">
+                    <p class="text-4xl mb-4">🍳</p>
+                    <h4 class="font-bold">Cooking</h4>
+                </div>
+                <div class="section-card p-10 rounded-[40px] bg-indigo-50">
+                    <p class="text-4xl mb-4">🎵</p>
+                    <h4 class="font-bold">Music</h4>
+                </div>
+                <div class="section-card p-10 rounded-[40px] bg-green-50">
+                    <p class="text-4xl mb-4">🇬🇧</p>
+                    <h4 class="font-bold">English</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: FAN GIRL (มุมติ่งดาราหล่อ) -->
+    <section class="py-24 bg-black text-white">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <h2 class="text-5xl font-bold mb-6">Handsome <br>Oppa Energy 💖</h2>
+                <p class="text-gray-400 text-lg">
+                    งานอดิเรกที่เป็นความสุขทางใจ คือการตามหวีดดาราที่หล่อแบบตะโกน! หล่อแบบทำลายล้าง! จินดาเชื่อว่าใบหน้าฟ้าประทานคือพลังงานในการเรียนภาษาอังกฤษค่ะ
+                </p>
+            </div>
+            <div class="flex-1 grid grid-cols-2 gap-4">
+                <div class="h-64 bg-gray-800 rounded-2xl animate-pulse"></div>
+                <div class="h-64 bg-gray-700 rounded-2xl animate-pulse mt-10"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: GOALS (เป้าหมายสุดปัง) -->
+    <section class="py-32 text-center bg-white relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none">
+            <h2 class="text-[150px] font-black leading-none">RICH PRETTY RICH PRETTY</h2>
+        </div>
+        <div class="relative z-10">
+            <h3 class="text-xl uppercase tracking-widest text-gray-400 mb-4">My Ultimate Goal</h3>
+            <h2 class="text-7xl md:text-9xl font-black mb-10 italic">BE <span class="text-pink-500">RICH</span> <br>& BEAUTIFUL</h2>
+            <p class="text-gray-500 max-w-lg mx-auto">
+                ทำงานให้หนัก พัฒนาตัวเองให้เก่ง เพื่อเป้าหมายคือการเป็น "สาวสวยและรวยมาก" ที่ได้กินซูชิและมัทฉะเกรดพรีเมียมทุกวัน!
+            </p>
+            <div class="mt-12">
+                <span class="px-6 py-2 border-2 border-black rounded-full font-bold uppercase text-xs tracking-widest">Connect with Jinda Malee.</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-[10px] text-gray-400 tracking-[0.5em] uppercase">
+        © 2026 Jinda M. | Panyapiwat Institute of Management
+    </footer>
+
+</body>
+</html>
